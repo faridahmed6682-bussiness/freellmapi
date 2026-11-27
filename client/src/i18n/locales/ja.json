@@ -15,6 +15,7 @@
     "switchToEnglish": "英語に切り替える",
     "modelsMenu": "モデルタイプを参照する",
     "agents": "エージェント",
+    "agentChat": "Agent",
     "logs": "ログ",
     "analyticsMenu": "分析ページ"
   },
@@ -1255,6 +1256,34 @@
       "zcode": "Z.ai が GLM モデル向けに作ったコーディングエージェント。プロバイダ登録経由で OpenAI 互換エンドポイントに接続できます。",
       "zero": "永続セッションや権限管理を備え、あらゆる OpenAI 互換プロバイダーに対応するローカル端末向けコーディングエージェント。"
     }
+  },
+  "agentChat": {
+    "title": "Agent",
+    "description": "Chat with the coding agent — build sites, fix code, and preview the result right here.",
+    "empty": "No messages yet. Ask the agent to build a website, fix a bug, or explain code.",
+    "placeholder": "Ask the agent to build something…",
+    "send": "Send",
+    "stop": "Stop",
+    "newChat": "New chat",
+    "streaming": "Agent is working…",
+    "activity": "Activity",
+    "stopped": "Stopped.",
+    "noStream": "The server did not return a stream.",
+    "skills": "Skills",
+    "tools": "Tools",
+    "viewInstructions": "View instructions",
+    "previewReady": "Preview ready",
+    "openPreview": "Open preview",
+    "askQuestionTitle": "The agent needs more information",
+    "submitAnswers": "Submit answers",
+    "skip": "Skip",
+    "questionsAnswered": "Answers submitted — the agent is continuing.",
+    "questionsSkipped": "Questions skipped — the agent is continuing with sensible defaults.",
+    "model": "Model",
+    "tokens": "Tokens",
+    "toolCalls": "Tool calls",
+    "fileCreated": "Created",
+    "fileEdited": "Edited"
   },
   "update": {
     "available": "New version available",

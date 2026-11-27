@@ -15,6 +15,7 @@
     "switchToEnglish": "Переключитися на англійську",
     "modelsMenu": "Перегляньте типи моделей",
     "agents": "Агенти",
+    "agentChat": "Agent",
     "logs": "Журнал",
     "analyticsMenu": "Сторінки аналітики"
   },
@@ -1255,6 +1256,34 @@
       "zcode": "Кодувний агент Z.ai для його моделей GLM, що підключається до будь-якого сумісного з OpenAI ендпоінту через реєстр провайдерів.",
       "zero": "Локальний термінальний агент для програмування зі збереженими сесіями, дозволами та будь-яким OpenAI-сумісним провайдером."
     }
+  },
+  "agentChat": {
+    "title": "Agent",
+    "description": "Chat with the coding agent — build sites, fix code, and preview the result right here.",
+    "empty": "No messages yet. Ask the agent to build a website, fix a bug, or explain code.",
+    "placeholder": "Ask the agent to build something…",
+    "send": "Send",
+    "stop": "Stop",
+    "newChat": "New chat",
+    "streaming": "Agent is working…",
+    "activity": "Activity",
+    "stopped": "Stopped.",
+    "noStream": "The server did not return a stream.",
+    "skills": "Skills",
+    "tools": "Tools",
+    "viewInstructions": "View instructions",
+    "previewReady": "Preview ready",
+    "openPreview": "Open preview",
+    "askQuestionTitle": "The agent needs more information",
+    "submitAnswers": "Submit answers",
+    "skip": "Skip",
+    "questionsAnswered": "Answers submitted — the agent is continuing.",
+    "questionsSkipped": "Questions skipped — the agent is continuing with sensible defaults.",
+    "model": "Model",
+    "tokens": "Tokens",
+    "toolCalls": "Tool calls",
+    "fileCreated": "Created",
+    "fileEdited": "Edited"
   },
   "update": {
     "available": "New version available",

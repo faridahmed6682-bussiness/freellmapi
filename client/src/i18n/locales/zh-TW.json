@@ -15,6 +15,7 @@
     "switchToEnglish": "切換為英文",
     "modelsMenu": "瀏覽模型類型",
     "agents": "代理程式",
+    "agentChat": "Agent",
     "logs": "日誌",
     "analyticsMenu": "分析頁面"
   },
@@ -1255,6 +1256,34 @@
       "zcode": "Z.ai 為其 GLM 模型打造的編程智能體，可透過提供方註冊表連線任何 OpenAI 相容端點。",
       "zero": "一款本機終端程式設計代理，支援持久化工作階段、權限控制與任意 OpenAI 相容提供方。"
     }
+  },
+  "agentChat": {
+    "title": "Agent",
+    "description": "Chat with the coding agent — build sites, fix code, and preview the result right here.",
+    "empty": "No messages yet. Ask the agent to build a website, fix a bug, or explain code.",
+    "placeholder": "Ask the agent to build something…",
+    "send": "Send",
+    "stop": "Stop",
+    "newChat": "New chat",
+    "streaming": "Agent is working…",
+    "activity": "Activity",
+    "stopped": "Stopped.",
+    "noStream": "The server did not return a stream.",
+    "skills": "Skills",
+    "tools": "Tools",
+    "viewInstructions": "View instructions",
+    "previewReady": "Preview ready",
+    "openPreview": "Open preview",
+    "askQuestionTitle": "The agent needs more information",
+    "submitAnswers": "Submit answers",
+    "skip": "Skip",
+    "questionsAnswered": "Answers submitted — the agent is continuing.",
+    "questionsSkipped": "Questions skipped — the agent is continuing with sensible defaults.",
+    "model": "Model",
+    "tokens": "Tokens",
+    "toolCalls": "Tool calls",
+    "fileCreated": "Created",
+    "fileEdited": "Edited"
   },
   "update": {
     "available": "发现新版本",

@@ -15,6 +15,7 @@
     "switchToEnglish": "ஆங்கிலத்திற்கு மாறவும்",
     "modelsMenu": "மாதிரி வகைகளை உலாவவும்",
     "agents": "முகவர்கள்",
+    "agentChat": "Agent",
     "logs": "பதிவுகள்",
     "analyticsMenu": "பகுப்பாய்வு பக்கங்கள்"
   },
@@ -1255,6 +1256,34 @@
       "zcode": "Z.ai's coding agent for its GLM models, speaking any OpenAI-compatible endpoint through a provider registry.",
       "zero": "நிலைத்த அமர்வுகள், அனுமதிகள் மற்றும் எந்த OpenAI-இணக்கமான வழங்குநருடனும் செயல்படும் உள்ளூர் டெர்மினல் கோடிங் ஏஜென்ட்."
     }
+  },
+  "agentChat": {
+    "title": "Agent",
+    "description": "Chat with the coding agent — build sites, fix code, and preview the result right here.",
+    "empty": "No messages yet. Ask the agent to build a website, fix a bug, or explain code.",
+    "placeholder": "Ask the agent to build something…",
+    "send": "Send",
+    "stop": "Stop",
+    "newChat": "New chat",
+    "streaming": "Agent is working…",
+    "activity": "Activity",
+    "stopped": "Stopped.",
+    "noStream": "The server did not return a stream.",
+    "skills": "Skills",
+    "tools": "Tools",
+    "viewInstructions": "View instructions",
+    "previewReady": "Preview ready",
+    "openPreview": "Open preview",
+    "askQuestionTitle": "The agent needs more information",
+    "submitAnswers": "Submit answers",
+    "skip": "Skip",
+    "questionsAnswered": "Answers submitted — the agent is continuing.",
+    "questionsSkipped": "Questions skipped — the agent is continuing with sensible defaults.",
+    "model": "Model",
+    "tokens": "Tokens",
+    "toolCalls": "Tool calls",
+    "fileCreated": "Created",
+    "fileEdited": "Edited"
   },
   "update": {
     "available": "New version available",

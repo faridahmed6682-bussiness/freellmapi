@@ -15,6 +15,7 @@
     "switchToEnglish": "Cambiar a inglés",
     "modelsMenu": "Explorar tipos de modelos",
     "agents": "Agentes",
+    "agentChat": "Agent",
     "logs": "Registros",
     "analyticsMenu": "Páginas de analíticas"
   },
@@ -1255,6 +1256,34 @@
       "zcode": "El agente de código de Z.ai para sus modelos GLM, compatible con cualquier endpoint OpenAI mediante un registro de proveedores.",
       "zero": "Un agente de programación para terminal local con sesiones persistentes, permisos y cualquier proveedor compatible con OpenAI."
     }
+  },
+  "agentChat": {
+    "title": "Agent",
+    "description": "Chat with the coding agent — build sites, fix code, and preview the result right here.",
+    "empty": "No messages yet. Ask the agent to build a website, fix a bug, or explain code.",
+    "placeholder": "Ask the agent to build something…",
+    "send": "Send",
+    "stop": "Stop",
+    "newChat": "New chat",
+    "streaming": "Agent is working…",
+    "activity": "Activity",
+    "stopped": "Stopped.",
+    "noStream": "The server did not return a stream.",
+    "skills": "Skills",
+    "tools": "Tools",
+    "viewInstructions": "View instructions",
+    "previewReady": "Preview ready",
+    "openPreview": "Open preview",
+    "askQuestionTitle": "The agent needs more information",
+    "submitAnswers": "Submit answers",
+    "skip": "Skip",
+    "questionsAnswered": "Answers submitted — the agent is continuing.",
+    "questionsSkipped": "Questions skipped — the agent is continuing with sensible defaults.",
+    "model": "Model",
+    "tokens": "Tokens",
+    "toolCalls": "Tool calls",
+    "fileCreated": "Created",
+    "fileEdited": "Edited"
   },
   "update": {
     "available": "New version available",

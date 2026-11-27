@@ -15,6 +15,7 @@
     "switchToEnglish": "अंग्रेजी पर स्विच करें",
     "modelsMenu": "मॉडल प्रकार ब्राउज़ करें",
     "agents": "एजेंट",
+    "agentChat": "Agent",
     "logs": "लॉग",
     "analyticsMenu": "विश्लेषिकी पेज"
   },
@@ -1255,6 +1256,34 @@
       "zcode": "GLM मॉडलों के लिए Z.ai का कोडिंग एजेंट; प्रदाता रजिस्ट्री से किसी भी OpenAI-संगत एंडपॉइंट से जुड़ता है।",
       "zero": "एक स्थानीय टर्मिनल कोडिंग एजेंट जिसमें स्थायी सत्र, अनुमतियाँ और किसी भी OpenAI-संगत प्रदाता का समर्थन है।"
     }
+  },
+  "agentChat": {
+    "title": "Agent",
+    "description": "Chat with the coding agent — build sites, fix code, and preview the result right here.",
+    "empty": "No messages yet. Ask the agent to build a website, fix a bug, or explain code.",
+    "placeholder": "Ask the agent to build something…",
+    "send": "Send",
+    "stop": "Stop",
+    "newChat": "New chat",
+    "streaming": "Agent is working…",
+    "activity": "Activity",
+    "stopped": "Stopped.",
+    "noStream": "The server did not return a stream.",
+    "skills": "Skills",
+    "tools": "Tools",
+    "viewInstructions": "View instructions",
+    "previewReady": "Preview ready",
+    "openPreview": "Open preview",
+    "askQuestionTitle": "The agent needs more information",
+    "submitAnswers": "Submit answers",
+    "skip": "Skip",
+    "questionsAnswered": "Answers submitted — the agent is continuing.",
+    "questionsSkipped": "Questions skipped — the agent is continuing with sensible defaults.",
+    "model": "Model",
+    "tokens": "Tokens",
+    "toolCalls": "Tool calls",
+    "fileCreated": "Created",
+    "fileEdited": "Edited"
   },
   "update": {
     "available": "New version available",

@@ -15,6 +15,7 @@
     "switchToEnglish": "영어로 전환",
     "modelsMenu": "모델 유형 찾아보기",
     "agents": "에이전트",
+    "agentChat": "Agent",
     "logs": "로그",
     "analyticsMenu": "분석 페이지"
   },
@@ -1255,6 +1256,34 @@
       "zcode": "Z.ai의 GLM 모델용 코딩 에이전트. 제공자 레지스트리를 통해 OpenAI 호환 엔드포인트를 사용할 수 있습니다.",
       "zero": "지속 세션, 권한 제어, 그리고 모든 OpenAI 호환 공급자를 지원하는 로컬 터미널 코딩 에이전트입니다."
     }
+  },
+  "agentChat": {
+    "title": "Agent",
+    "description": "Chat with the coding agent — build sites, fix code, and preview the result right here.",
+    "empty": "No messages yet. Ask the agent to build a website, fix a bug, or explain code.",
+    "placeholder": "Ask the agent to build something…",
+    "send": "Send",
+    "stop": "Stop",
+    "newChat": "New chat",
+    "streaming": "Agent is working…",
+    "activity": "Activity",
+    "stopped": "Stopped.",
+    "noStream": "The server did not return a stream.",
+    "skills": "Skills",
+    "tools": "Tools",
+    "viewInstructions": "View instructions",
+    "previewReady": "Preview ready",
+    "openPreview": "Open preview",
+    "askQuestionTitle": "The agent needs more information",
+    "submitAnswers": "Submit answers",
+    "skip": "Skip",
+    "questionsAnswered": "Answers submitted — the agent is continuing.",
+    "questionsSkipped": "Questions skipped — the agent is continuing with sensible defaults.",
+    "model": "Model",
+    "tokens": "Tokens",
+    "toolCalls": "Tool calls",
+    "fileCreated": "Created",
+    "fileEdited": "Edited"
   },
   "update": {
     "available": "New version available",

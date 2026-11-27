@@ -115,6 +115,51 @@ export const agentAdminRouter = Router();
 agentAdminRouter.get('/skills', listSkillsHandler);
 agentAdminRouter.get('/tools', listToolsHandler);
 
+// Dashboard chat — same SSE turn as POST /v1/agent/chat, authenticated by the
+// dashboard session (requireAuth is applied at the mount in app.ts), so the
+// dashboard can run the agent without the unified key. No requireInferenceAuth
+// here: the session gate is the auth.
+agentAdminRouter.post('/chat', (req: Request, res: Response) => {
+  const body = req.body ?? {};
+  runAgentChatSse(
+    {
+      messages: body.messages,
+      model: body.model,
+      sessionId: body.sessionId,
+      allowTools: body.allowTools,
+    },
+    res,
+  ).catch((err: any) => {
+    if (!res.headersSent) {
+      res.status(500).json({ error: { message: String(err?.message || err), type: 'agent_error' } });
+    } else {
+      try {
+        res.write(`data: ${JSON.stringify({ type: 'error', error: String(err?.message || err).slice(0, 1000) })}\n\n`);
+        res.end();
+      } catch {
+        /* client gone */
+      }
+    }
+  });
+});
+
+// Dashboard companion to POST /v1/agent/answer-question: lets a dashboard
+// user answer an ask_question turn instead of waiting out the 5-minute
+// auto-skip.
+agentAdminRouter.post('/answer-question', (req: Request, res: Response) => {
+  const body = req.body ?? {};
+  const ok = resolvePendingQuestion(String(body.questionId || ''), {
+    answers: body.answers,
+    skipped: body.skipped,
+    notes: body.notes,
+  });
+  if (!ok) {
+    res.status(404).json({ error: { message: 'No pending question with that id (it may have timed out).', type: 'not_found' } });
+    return;
+  }
+  res.json({ ok: true });
+});
+
 // Direct single-tool execution — dashboard session only (requireAuth is
 // applied at the mount in app.ts). Never exposed on the unified-key surface.
 agentAdminRouter.post('/tools/:name', async (req: Request, res: Response) => {
