@@ -91,6 +91,30 @@ async function main() {
     startCustomModelSync(getDb(), scheduler);
     startBuiltinModelDiscovery(getDb(), scheduler);
 
+    // Agent layer: in-process Nexus scheduler + background job worker.
+    // Dynamic import + try/catch so a failure here never prevents the
+    // server from starting; the /v1 proxy keeps working without the agent.
+    void (async () => {
+      try {
+        const [{ wireNexusScheduler }, { startJobWorker }, { runAgentTurn }] = await Promise.all([
+          import('./agent/nexusTools.js'),
+          import('./agent/jobs.js'),
+          import('./agent/orchestrator.js'),
+        ]);
+        wireNexusScheduler();
+        startJobWorker(async (job) => {
+          const result = await runAgentTurn({
+            messages: [{ role: 'user', parts: [{ text: job.prompt }] }],
+            sessionId: job.sessionId,
+          });
+          return { summary: result.text.slice(0, 500), previewUrl: result.previewUrl };
+        });
+        console.log('[agent] Nexus scheduler + job worker started');
+      } catch (err: any) {
+        console.error(`[agent] scheduler wiring failed (server continues without the agent): ${err?.message || err}`);
+      }
+    })();
+
     // Post-sleep recovery: while the host was suspended (laptop lid, VM
     // pause) timers and keep-alive sockets froze, so the first requests after
     // wake used to hit dead pooled connections and pre-sleep key statuses

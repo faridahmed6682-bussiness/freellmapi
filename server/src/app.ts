@@ -34,6 +34,8 @@ import { geminiRouter } from './routes/gemini.js';
 import { ollamaRouter } from './routes/ollama.js';
 import { urlTokenRouter } from './routes/url-tokens.js';
 import { updateRouter } from './routes/update.js';
+import { agentRouter, agentAdminRouter } from './routes/agent.js';
+import { AGENT_PROJECTS_DIR } from './agent/paths.js';
 import { moderationRouter } from './routes/moderation.js';
 import { requireAuth } from './middleware/requireAuth.js';
 import { createHostGuard } from './middleware/allowed-hosts.js';
@@ -321,6 +323,7 @@ export function createApp(config?: Config) {
   app.use('/api/cache', requireAuth, cacheRouter);
   app.use('/api/compression', requireAuth, compressionRouter);
   app.use('/api/update', requireAuth, updateRouter);
+  app.use('/api/agent', requireAuth, agentAdminRouter);
 
   // Health check — no auth required.
   app.get('/api/ping', (_req, res) => {
@@ -353,6 +356,9 @@ export function createApp(config?: Config) {
   // when the caller sends `anthropic-version`, else it falls through). All other
   // paths it doesn't own fall through to the OpenAI router untouched.
   app.use('/v1', anthropicRouter);
+  // Agent layer (server/src/agent): unified-key auth inside its own routes.
+  // Mounted before the OpenAI proxy router so /v1/agent/* is claimed here.
+  app.use('/v1/agent', agentRouter);
   app.use('/v1', proxyRouter);
   // OpenAI Moderation API shim (POST /v1/moderations)
   app.use('/v1', moderationRouter);
@@ -376,6 +382,9 @@ export function createApp(config?: Config) {
   // static / SPA-fallback block below so these root paths resolve to JSON
   // instead of index.html.
   app.use(statusRouter);
+
+  // Built agent sites (server/data/agent/projects) — no-cache static.
+  app.use('/agent-projects', express.static(AGENT_PROJECTS_DIR, { maxAge: 0, etag: false }));
 
   // Error handler (for API routes)
   app.use(errorHandler);
